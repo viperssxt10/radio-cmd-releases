@@ -25,11 +25,29 @@ Hardware needs vary by feature. A DigiRig with a compatible radio or a KISS TNC 
 
 ## Mac desktop screenshots
 
-These screens were captured from the Mac app’s illustrated manual using a sample station. The interface has evolved since these captures.
+These screenshots show the Mac dashboard from **Radio CMD 8.6.2 (build 898)** with sample station and receiver data.
 
 ### Station overview
 
 ![Radio CMD for Mac showing incoming APRS packets, local weather, and transmission confirmations](docs/screenshots/mac-overview.jpg)
+
+### APRS watchlist and alert history
+
+Track individual callsigns and SSIDs over local RF, APRS-IS, or both. Set a proximity radius, movement threshold, and cooldown for alerts.
+
+![APRS watchlist with three tracked stations and a history of proximity, movement, and online alerts](docs/screenshots/mac-watchlist.jpg)
+
+### ADS-B aircraft tracking
+
+![ADS-B receiver selection and six sample aircraft over the Chicago area](docs/screenshots/mac-ads-b.jpg)
+
+### AIS vessel tracking
+
+![AIS vessel positions on Lake Michigan with the selected vessel’s course and speed](docs/screenshots/mac-ais.jpg)
+
+### Satellite tracking
+
+![ISS ground track, horizon footprint, polar sky view, elevation, range, and Doppler shift](docs/screenshots/mac-satellites.jpg)
 
 ### DigiRig and Dire Wolf setup
 
