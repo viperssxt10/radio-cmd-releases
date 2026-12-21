@@ -2,7 +2,7 @@
 
 Radio CMD is a desktop app for running an amateur radio station from an Apple silicon Mac. The project started as a way to share readings from an Ambient Weather WS-2000 over APRS and grew into a station console for packets, weather, radio audio, and SDR receivers.
 
-[Latest Mac release](https://github.com/viperssxt10/radio-cmd-releases/releases/latest) · [Homebrew tap](https://github.com/viperssxt10/homebrew-tap) · [Support](https://viperssxt10.github.io/radio-cmd-releases/)
+[Latest Mac release](https://github.com/viperssxt10/radio-cmd-releases/releases/latest) · [Illustrated user manual (8.6.2)](https://viperssxt10.github.io/radio-cmd-releases/manual.html) · [Homebrew tap](https://github.com/viperssxt10/homebrew-tap) · [Support](https://viperssxt10.github.io/radio-cmd-releases/)
 
 ## What you can do
 
