@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Support · Radio CMD Mobile</title><link rel="stylesheet" href="style.css"></head>
+<body><header><strong>◉ Radio CMD</strong><nav><a href="./">Support</a><a href="privacy.html">Privacy</a></nav></header><main><h1>Radio CMD Mobile support</h1>
+<p class="intro">Use your iPhone or iPad to check your station, follow APRS traffic and control a paired Mac.</p>
+<h2>Try it without a radio</h2>
+<p>On the welcome screen, tap <b>Explore demo</b>. You can browse simulated stations, weather and radio tools without pairing a Mac or transmitting. Tap <b>Exit demo</b> when you’re ready to connect.</p>
+<h2>Connect your station</h2>
+<ol><li>Install <a href="https://github.com/viperssxt10/radio-cmd-releases/releases/latest">Radio CMD for Apple silicon</a> on your Mac. For GPS sharing use version 8.6.0 or later.</li>
+<li>Enable the web dashboard on the Mac and set a private access code. Keep the Mac awake and the station running.</li>
+<li>Connect both devices to the same private network or a compatible VPN. Open the pairing QR code on the Mac. Scan it in Radio CMD Mobile and enter the dashboard code.</li>
+<li>For manual pairing enter the Mac’s private HTTPS address with port 8765, the SHA-256 certificate fingerprint shown on your Mac and the access code.</li></ol>
+<h2>Having trouble?</h2>
+<details open><summary>My phone cannot reach the Mac</summary><p>Check Local Network access for Radio CMD in Settings. Confirm the Mac’s current address, dashboard port and access code. If the certificate changes, verify its fingerprint on your own Mac before pairing again. Keep the dashboard off the public internet.</p></details>
+<details><summary>I cannot see a GPS fix</summary><p>Open Station tools → GPS sharing. Choose This device and allow location while using the app, or select a dedicated USB GPS connected to the Mac. For USB, match the baud rate and verify the receiver sends NMEA RMC. Preview before sharing. Live tracking stops in the background.</p></details>
+<details><summary>Who can see my position?</summary><p>One-time and live sharing show your latest fix to users of your station dashboard. Clear station marker removes it. APRS beaconing sends your position publicly by radio. Only transmit where authorized. Stopping cannot recall a broadcast.</p></details>
+<details><summary>How do I disconnect?</summary><p>Use Forget station to remove saved pairing details. To revoke access for other devices, change the dashboard access code on the Mac. For radio setup and troubleshooting, see the User manual in Station tools.</p></details>
+<h2>Contact support</h2><p>Include the mobile and Mac app versions, your device model and the steps to reproduce the problem. GitHub issues are public. Remove access codes, QR codes, location, messages, callsigns and identifying details from screenshots.</p>
+<p><a class="cta" href="https://github.com/viperssxt10/radio-cmd-releases/issues/new">Open a public support issue</a></p>
+<p>For a vulnerability or a sensitive privacy incident, <a href="https://github.com/viperssxt10/radio-cmd-releases/security/advisories/new">send a private security report</a>. Never include credentials.</p>
+</main><footer>Radio CMD Mobile · <a href="./">Support</a> · <a href="privacy.html">Privacy policy</a></footer></body></html>
